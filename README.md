@@ -71,3 +71,6 @@ ChatGPT was used for learning support, coding guidance, and debugging assistance
 **Name:** Fog Mode  
 **Category:** Smart Travel / Transportation  
 **Purpose:** Train Connection Risk Alert System
+## 🌐 Live Demo
+
+https://fog-mode-alert.streamlit.app/
